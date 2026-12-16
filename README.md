@@ -1,4 +1,4 @@
-# Sistem Deteksi Kekerasan (Violence Detection)
+# Jangan Keras-Keras
 
 Aplikasi pemantauan dan deteksi kekerasan berbasis **Computer Vision (V-JEPA 2)** dengan arsitektur client-server:
 
